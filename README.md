@@ -4,6 +4,7 @@ Project page: https://boostyourlatents.github.io/
 
 - Paper: https://arxiv.org/abs/2611.41864
 - Code: https://github.com/giorgospets/semantic-aware-decoding
+- Models: https://huggingface.co/giorgospets/semantic-aware-decoder
 
 The page is a static site (`index.html` + `static/`) served by GitHub Pages. To preview locally:
 
